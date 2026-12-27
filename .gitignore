@@ -27,3 +27,12 @@ frontend/.env.*
 # Misc
 .DS_Store
 *.log
+
+# Keys and credentials
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+credentials.json

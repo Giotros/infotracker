@@ -1,4 +1,6 @@
-# InfoTracker
+<p align="center">
+  <img src="assets/banner.svg" alt="InfoTracker. Supplier feeds, kept in one place." width="100%"/>
+</p>
 
 A small tool I built to keep track of product data from supplier XML feeds.
 
@@ -20,6 +22,12 @@ into a database on demand so you have a history instead of just today's file.
   mapping, and upserts one row per product per day into `product_data`.
 - **Frontend (`frontend/`)**: Next.js app for logging in, adding suppliers,
   and editing their field mappings.
+
+## Architecture
+
+<p align="center">
+  <img src="assets/architecture.svg" alt="How InfoTracker fits together: supplier feeds, field mapping, collector, PostgreSQL, web UI." width="100%"/>
+</p>
 
 ## Running it locally
 
@@ -88,6 +96,12 @@ to do:
 - Handle feeds where products aren't under a `<product>` tag, and other
   XML shapes I haven't run into yet
 - Tests, especially around the collector's parsing
+
+## Examples and security
+
+A worked example, from registering a feed to reading the collected rows, is
+in [docs/EXAMPLES.md](docs/EXAMPLES.md). To report a security problem, see
+[SECURITY.md](SECURITY.md).
 
 ## License
 

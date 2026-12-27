@@ -13,12 +13,12 @@ into a database on demand so you have a history instead of just today's file.
 
 ## How it works
 
-- **Backend (`api/`)** — FastAPI + SQLAlchemy + PostgreSQL. Handles users
+- **Backend (`api/`)**: FastAPI + SQLAlchemy + PostgreSQL. Handles users
   (JWT login), suppliers, and the per-supplier field mapping.
-- **Collector (`run_collector.py`)** — a plain script that walks every
+- **Collector (`run_collector.py`)**: a plain script that walks every
   supplier in the database, downloads its XML feed, applies the field
   mapping, and upserts one row per product per day into `product_data`.
-- **Frontend (`frontend/`)** — Next.js app for logging in, adding suppliers,
+- **Frontend (`frontend/`)**: Next.js app for logging in, adding suppliers,
   and editing their field mappings.
 
 ## Running it locally
@@ -91,4 +91,4 @@ to do:
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE).
